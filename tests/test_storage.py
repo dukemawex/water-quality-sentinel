@@ -1,5 +1,7 @@
 """Tests for the ReadingStore and AlertStore storage backends."""
 
+from __future__ import annotations
+
 import json
 import pytest
 from datetime import datetime, timezone
